@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shooter Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    Score: <span id="score">0</span><br>
+    Highscore: <span id="highscore">0</span><br>
+    Lives: <span id="lives">3</span>
+  </div>
+  <button id="startBtn">Start Game</button>
+  <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+  <!-- Tombol kontrol -->
+  <div id="controls">
+    <div class="btn" id="leftBtn">◀</div>
+    <div class="btn" id="shootBtn">★</div>
+    <div class="btn" id="rightBtn">▶</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
